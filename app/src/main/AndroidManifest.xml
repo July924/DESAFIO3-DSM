@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.recursos">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:label="RecursosApp"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MaterialComponents.Light.NoActionBar">
+
+        <!-- Actividad para crear/editar recursos -->
+        <activity
+            android:name="recursos.ui.main.AddEditResourceActivity"
+            android:exported="false" />
+
+        <!-- Actividad principal -->
+        <activity
+            android:name="recursos.ui.main.MainActivity"
+            android:exported="false" />
+
+        <!-- Registro de usuario -->
+        <activity
+            android:name="recursos.ui.auth.RegisterActivity"
+            android:exported="false" />
+
+        <!-- Login (pantalla de inicio con launcher) -->
+        <activity
+            android:name="recursos.ui.auth.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>
